@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Contato e suporte do PontoView Studio." />
-  <title>Contato e suporte | PontoView Studio</title>
+  <meta name="description" content="Contato e suporte do PontoView gêcês." />
+  <title>Contato e suporte | PontoView gêcês.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -16,7 +16,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./studio.html"><img src="./assets/pontoview-logo-blue.png" alt="PontoView" /><span>Studio</span></a>
+    <a class="brand" href="./studio.html"><img src="./assets/pontoview-logo-blue.png" alt="PontoView" /><span>gêcês.</span></a>
     <div class="top-actions"><span class="connected"><i></i> Conectado</span><a class="avatar" id="avatar" href="./studio.html">P</a></div>
   </header>
 
@@ -25,7 +25,7 @@
 
     <div class="quick">
       <a href="mailto:pontoviewmidia@gmail.com"><span class="material-symbols-rounded">mail</span>pontoviewmidia@gmail.com</a>
-      <a class="whatsapp" id="whatsappTop" href="#"><span class="material-symbols-rounded">chat</span>WhatsApp para urgências</a>
+      <a class="whatsapp" id="whatsappTop" href="#"><span class="material-symbols-rounded">chat</span>Portal de suporte</a>
     </div>
 
     <div class="grid">
@@ -40,14 +40,14 @@
         <form class="form" id="supportForm">
           <div class="field"><label for="category">Categoria</label><select id="category"><option value="Suporte técnico">Suporte técnico</option><option value="Financeiro">Financeiro</option><option value="Comercial">Comercial</option></select></div>
           <div class="field"><label for="subject">Assunto</label><input id="subject" required placeholder="Ex.: Overlay não atualiza no Program" /></div>
-          <div class="field"><label for="product">Overlay relacionado</label><select id="product"><option value="Nenhum / não se aplica">Nenhum / não se aplica</option><option value="PontoView News">PontoView News</option><option value="PontoView Weather">PontoView Weather</option><option value="PontoView Lower Thirds">PontoView Lower Thirds</option><option value="PontoView Studio / Assinatura">PontoView Studio / Assinatura</option></select></div>
+          <div class="field"><label for="product">Overlay relacionado</label><select id="product"><option value="Nenhum / não se aplica">Nenhum / não se aplica</option><option value="PontoView News">PontoView News</option><option value="PontoView Weather">PontoView Weather</option><option value="PontoView Lower Thirds">PontoView Lower Thirds</option><option value="PontoView gêcês. / Assinatura">PontoView gêcês. / Assinatura</option></select></div>
           <div class="field"><label for="message">Mensagem</label><textarea id="message" required placeholder="Descreva o que aconteceu, o que deveria acontecer e quando o problema começou."></textarea></div>
-          <div class="hint">Para ocorrências urgentes, use o botão de WhatsApp acima.</div>
+          <div class="hint">Para ocorrências urgentes, informe a urgência no canal institucional de suporte.</div>
           <button class="submit" type="submit"><span class="material-symbols-rounded">mail</span>Preparar e-mail</button>
         </form>
       </section>
     </div>
-    <a class="back" href="./studio.html">← Voltar ao Studio</a>
+    <a class="back" href="./studio.html">← Voltar ao gêcês.</a>
   </main>
 
   <script src="./app-config.js"></script>
@@ -55,7 +55,6 @@
   <script>
     (() => {
       const EMAIL = 'pontoviewmidia@gmail.com';
-      const WHATSAPP = '552799901169';
       const cfg = window.PV_CONFIG || {};
       const params = new URLSearchParams(location.search);
       const category = document.getElementById('category');
@@ -63,8 +62,7 @@
       const form = document.getElementById('supportForm');
       const whatsappTop = document.getElementById('whatsappTop');
       if (params.get('categoria') === 'financeiro') category.value = 'Financeiro';
-      const waText = 'Olá, preciso de ajuda com o PontoView Studio.';
-      whatsappTop.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(waText)}`;
+      whatsappTop.href = "https://pontoview.com.br/contato/?categoria=Suporte";
       whatsappTop.target = '_blank';
       whatsappTop.rel = 'noopener noreferrer';
 
@@ -91,7 +89,7 @@
           '',
           message
         ].filter((line, index) => line || index === 3).join('\n');
-        location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(`[PontoView Studio] ${subject}`)}&body=${encodeURIComponent(body)}`;
+        location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(`[PontoView gêcês.] ${subject}`)}&body=${encodeURIComponent(body)}`;
       });
       loadUser();
     })();

@@ -1,4 +1,4 @@
-/* PontoView Studio: auth only, never OBS broadcast/output. */
+/* PontoView gêcês: auth only, never OBS broadcast/output. */
 .pv-studio-auth{display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(420px,.95fr)!important;min-height:100dvh!important}
 .pv-studio-auth .pv-auth-identity{min-height:100dvh;display:flex!important;flex-direction:column}
 .pv-studio-auth .pv-auth-logo-wrap{display:flex;align-items:center;color:#fff!important}
@@ -67,7 +67,7 @@
 .pv-studio-editorial .pv-auth-copy {max-width:640px!important;margin:auto 0!important}
 .pv-studio-editorial .pv-studio-kicker {
   display:inline-flex;align-items:center;gap:10px;color:#e1efff!important;
-  font:700 11px/1.3 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;
+  font:700 11px/1.3 Arial,sans-serif;letter-spacing:.17em;text-transform:none;
 }
 .pv-studio-editorial .pv-studio-kicker::before {
   content:"";width:7px;height:7px;border-radius:50%;background:#4cecf6;

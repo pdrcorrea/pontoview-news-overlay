@@ -24,7 +24,7 @@
   if (!document.querySelector('meta[name="application-name"]')) {
     const appName = document.createElement('meta');
     appName.name = 'application-name';
-    appName.content = 'PontoView Studio';
+    appName.content = 'PontoView gêcês.';
     document.head.appendChild(appName);
   }
   if (!document.querySelector('meta[name="mobile-web-app-capable"]')) {
