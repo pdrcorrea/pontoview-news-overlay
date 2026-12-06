@@ -1,0 +1,23 @@
+/* PontoView — padrão de rodapé público v1. Compartilhado entre produtos. */
+footer.pvf{box-sizing:border-box;width:100%;margin:0;padding:48px 24px 22px;background:#082550;color:#d8e7fa;font:400 14px/1.6 Arial,Helvetica,sans-serif;text-align:left}
+.pvf *{box-sizing:border-box}
+.pvf .pvf-inner{width:min(1170px,100%);margin:0 auto}
+.pvf .pvf-grid{display:grid;grid-template-columns:minmax(240px,1.35fr) repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+.pvf .pvf-brand{display:inline-flex;align-items:center;gap:10px;color:#fff!important;text-decoration:none;white-space:nowrap;font-family:"Nunito Sans",Arial,sans-serif}
+.pvf .pvf-product{font-size:28px;font-weight:800;letter-spacing:-.055em;line-height:1}
+.pvf .pvf-signature{display:inline-flex;align-items:center;gap:5px;border-left:1px solid #ffffff61;padding-left:10px;font-size:15px;font-weight:400;line-height:1;letter-spacing:-.035em}
+.pvf .pvf-signature img{width:23px;height:23px;object-fit:contain;flex:none}
+.pvf .pvf-signature b{font-weight:800}
+.pvf .pvf-slogan{margin:16px 0 0;color:#b8cfe7;font-size:14px}
+.pvf .pvf-col{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0}
+.pvf .pvf-col h2{font:800 12px/1.5 "Nunito Sans",Arial,sans-serif;text-transform:uppercase;letter-spacing:.085em;color:#70ddea;margin:0 0 6px}
+.pvf a:not(.pvf-brand){color:#d8e7fa!important;text-decoration:none;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.pvf a:hover:not(.pvf-brand){color:#70ddea!important;text-decoration:underline;text-underline-offset:3px}
+.pvf a:focus-visible{outline:2px solid #70ddea;outline-offset:4px;border-radius:2px}
+.pvf .pvf-institutional{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:32px}
+.pvf .pvf-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:24px;padding-top:20px;border-top:1px solid #26436a;color:#8ea9c7;font-size:12px}
+.pvf .pvf-bottom nav{display:flex;gap:8px 20px;flex-wrap:wrap}
+.pvf .pvf-bottom a{color:#a6dcf6!important;font-size:12px}
+@media(max-width:900px){.pvf .pvf-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.pvf .pvf-identity{grid-column:1/-1}}
+@media(max-width:600px){footer.pvf{padding:32px 20px 20px}.pvf .pvf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.pvf .pvf-product{font-size:25px}.pvf .pvf-signature{font-size:13px;padding-left:8px;gap:4px}.pvf .pvf-institutional{margin-top:24px;gap:8px 18px}.pvf .pvf-bottom{align-items:flex-start;flex-direction:column}.pvf a:not(.pvf-brand){font-size:13px}}
+@media(max-width:340px){.pvf .pvf-grid{grid-template-columns:1fr}}
