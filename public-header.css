@@ -1,6 +1,327 @@
-.pv-shared-header{position:fixed;z-index:90;top:13px;left:50%;transform:translateX(-50%);width:min(1170px,calc(100% - 48px));height:70px;box-sizing:border-box;display:flex;align-items:center;gap:22px;padding:0 8px;border:1px solid transparent;border-radius:23px;color:#fff;font-family:"Nunito Sans",Arial,sans-serif;transition:top .28s,width .28s,height .28s,padding .28s,background .28s,box-shadow .28s}.pv-shared-header.light{color:#092e70}.pv-shared-header.is-compact{top:9px;width:min(1100px,calc(100% - 48px));height:59px;padding:0 15px 0 21px;background:#ffffffF5;border-color:#dce7f3;box-shadow:0 10px 30px #092e7026;backdrop-filter:blur(22px);color:#092e70}.pv-shared-brand{display:flex;align-items:center;gap:10px;color:inherit!important;white-space:nowrap;text-decoration:none}.pv-shared-product{font-size:28px;font-weight:800;letter-spacing:-.055em;line-height:1}.pv-shared-signature{display:flex;align-items:center;gap:5px;padding-left:10px;border-left:1px solid currentColor;font-size:15px;line-height:1}.pv-shared-signature img{width:23px;height:23px;object-fit:contain}.pv-shared-header:not(.light):not(.is-compact) .pv-shared-signature img{filter:none;content:url('https://pontoview.com.br/assets/PontoViewIconBranco.png')}.pv-shared-nav{display:flex;gap:3px;margin-left:auto}.pv-shared-actions{display:flex;gap:7px;flex:none}.pv-shared-header a,.pv-shared-header button{font-family:inherit}.pv-shared-nav a,.pv-shared-actions a,.pv-shared-actions button{padding:9px 11px;border-radius:11px;color:inherit;background:transparent;border:0;text-decoration:none;font-size:13px;font-weight:750;white-space:nowrap;cursor:pointer}.pv-shared-actions .pv-shared-cta{background:#57edf7;color:#073977}.pv-shared-header.is-compact .pv-shared-cta,.pv-shared-header.light .pv-shared-cta{background:#0757be;color:white}.pv-shared-toggle{width:44px;height:44px;flex:none;margin-left:auto;border:1px solid #79dcfa52;border-radius:13px;background:#08408ca6;color:white;cursor:pointer;font-size:23px}.pv-shared-menu{position:fixed;z-index:95;top:77px;right:max(24px,calc((100vw - 1100px)/2));width:min(410px,calc(100% - 36px));box-sizing:border-box;padding:14px;border-radius:21px;background:#06255bfa;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:min(72dvh,660px);overflow:auto;box-shadow:0 22px 58px #00113a6b}.pv-shared-menu[hidden]{display:none}.pv-shared-menu a,.pv-shared-menu button{display:flex;align-items:center;min-height:52px;padding:10px 12px;color:#f1f9ff!important;background:#ffffff12;border:1px solid #81d0f624;border-radius:12px;text-decoration:none;font:700 13px "Nunito Sans",Arial,sans-serif;cursor:pointer}.pv-shared-inner{padding-top:85px}.pv-shared-legal .legal-page{padding-top:90px}@media(min-width:761px) and (max-width:1080px){.pv-shared-header{gap:12px}.pv-shared-nav a{padding:9px;font-size:12px}.pv-shared-actions{display:none}}@media(max-width:760px){.pv-shared-header{top:7px;width:calc(100% - 32px);height:54px;padding:0 2px;gap:8px}.pv-shared-header.is-compact{top:7px;width:calc(100% - 28px);height:54px;padding:0 9px 0 13px;border-radius:18px}.pv-shared-nav,.pv-shared-actions{display:none}.pv-shared-product{font-size:25px}.pv-shared-brand{gap:8px}.pv-shared-signature{font-size:13px;padding-left:8px;gap:4px}.pv-shared-toggle{width:42px;height:42px}.pv-shared-menu{top:70px;left:14px;right:14px;width:auto;max-height:min(67dvh,540px)}.pv-shared-menu a,.pv-shared-menu button{min-height:47px}}@media(max-width:390px){.pv-shared-menu{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.pv-shared-header{transition:none}}
-/* Match the institutional floating header, using the unmodified official mark. */
-.pv-shared-header.is-compact{background:rgba(4,35,91,.94);border-color:rgba(132,210,245,.34);color:#fff;box-shadow:0 13px 38px rgba(0,20,58,.28)}
-.pv-shared-header.is-compact .pv-shared-signature img{content:url('https://pontoview.com.br/assets/PontoViewIconBranco.png');filter:none}
-.pv-shared-header.is-compact .pv-shared-cta{background:#57edf7;color:#073977}
-@media(min-width:1081px){.pv-shared-toggle{margin-left:0}}
+.pv-unified-header .pv-home-header{height:76px;display:flex;align-items:center;gap:34px;padding:0 clamp(22px,5vw,72px);background:rgba(247,249,252,.94);border-bottom:1px solid #e4eaf1;position:sticky;top:0;z-index:40;backdrop-filter:blur(18px)}
+.pv-unified-header .pv-home-brand{display:flex;align-items:center;gap:10px;color:#14233a;flex-shrink:0}
+.pv-unified-header .pv-home-brandmark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:#eaf1f8;border:1px solid #dce7f1;overflow:hidden}
+.pv-unified-header .pv-home-brandmark img{width:100%;height:100%;object-fit:contain}
+.pv-unified-header .pv-home-brandname strong,.pv-unified-header .pv-home-brandname small{display:block}
+.pv-unified-header .pv-home-brandname strong{font-size:18px;letter-spacing:-.04em}
+.pv-unified-header .pv-home-brandname small{margin-top:2px;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#6f8195}
+.pv-unified-header .pv-home-nav{display:flex;gap:24px;align-items:center;margin-left:auto}
+.pv-unified-header .pv-home-nav a{font-size:12px;font-weight:650;color:#596b7f;transition:color .2s ease}
+.pv-unified-header .pv-home-nav a:hover{color:#073f85}
+@media(max-width:1120px){.pv-unified-header .pv-home-nav{display:none}
+}
+@media(max-width:760px){.pv-unified-header .pv-home-header{height:68px;padding:0 18px}
+.pv-unified-header .pv-home-header .pv-home-brandmark{width:36px;height:36px}
+.pv-unified-header .pv-home-header .pv-home-brandname strong{font-size:16px}
+}
+
+.pv-unified-header .pv-home-header{
+  position:fixed;
+  top:18px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:80;
+  width:min(1140px,calc(100% - 28px));
+  height:68px;
+  padding:0 12px 0 18px;
+  gap:18px;
+  background:rgba(255,255,255,.80);
+  border:1px solid rgba(255,255,255,.88);
+  border-radius:24px;
+  box-shadow:0 15px 42px rgba(0,42,76,.10);
+  backdrop-filter:blur(22px) saturate(155%);
+  -webkit-backdrop-filter:blur(22px) saturate(155%)
+}
+.pv-unified-header .pv-home-brand{gap:10px;margin-right:auto;min-width:0}
+.pv-unified-header .pv-home-brandmark{width:38px;height:38px;padding:0;border:0!important;border-radius:11px!important;background:transparent!important;box-shadow:none!important;overflow:hidden;flex:0 0 auto;display:grid;place-items:center}
+.pv-unified-header .pv-home-brand-logo{display:none!important}
+.pv-unified-header .pv-home-brand-icon{display:block!important;width:38px!important;height:38px!important;object-fit:contain}
+.pv-unified-header .pv-home-brandname{display:flex;align-items:baseline;gap:5px;white-space:nowrap;line-height:1}
+.pv-unified-header .pv-home-brandname strong{display:inline!important;font-size:17px;font-weight:850;letter-spacing:-.035em;color:#173552}
+.pv-unified-header .pv-home-brandname small{display:inline!important;margin:0;font-size:15px;font-weight:650;letter-spacing:-.02em;text-transform:none;color:#6a7e92}
+.pv-unified-header .pv-home-header .pv-home-nav{gap:4px;margin-left:0}
+.pv-unified-header .pv-home-header .pv-home-nav a{position:relative;padding:10px 11px;border-radius:11px;color:#38526a;font-size:13px;font-weight:750;transition:background-color .22s ease,color .22s ease,transform .22s ease}
+.pv-unified-header .pv-home-header .pv-home-nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:999px;background:#49c2f2;transform:scaleX(0);transform-origin:center;transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.pv-unified-header .pv-home-header .pv-home-nav a:hover{background:#edf6fb;color:#073f85;transform:translateY(-1px)}
+.pv-unified-header .pv-home-header .pv-home-nav a:hover::after{transform:scaleX(1)}
+.pv-unified-header .pv-home-header-actions{display:flex;align-items:center;gap:8px;margin-left:4px}
+.pv-unified-header .pv-home-header-login{min-height:42px;padding:0 12px;border-radius:11px;display:inline-flex;align-items:center;color:#38526a;font-size:13px;font-weight:800;transition:background .18s ease,color .18s ease,transform .18s ease}
+.pv-unified-header .pv-home-header-login:hover{background:#edf6fb;color:#073f85;transform:translateY(-1px)}
+.pv-unified-header .pv-home-header-cta{min-height:42px;padding:0 14px;border-radius:13px;display:inline-flex;align-items:center;gap:8px;background:#073f85;color:#fff;font-size:13px;font-weight:850;box-shadow:0 8px 20px rgba(7,63,133,.12);transition:background .18s ease,transform .18s ease,box-shadow .18s ease}
+.pv-unified-header .pv-home-header-cta:hover{background:#0a4d9e;transform:translateY(-1px);box-shadow:0 10px 24px rgba(7,63,133,.16)}
+.pv-unified-header .pv-home-header-cta svg{width:16px;height:16px}
+.pv-unified-header .pv-home-menu-button{width:56px;height:56px;margin-left:0;border:0;border-radius:17px;background:#082947;color:#fff;display:grid;place-items:center;cursor:pointer;flex:0 0 auto;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.pv-unified-header .pv-home-menu-button:hover{transform:translateY(-1px);background:#0b3559;box-shadow:0 10px 24px rgba(8,41,71,.14)}
+.pv-unified-header .pv-home-menu-button svg{width:28px;height:28px;stroke-width:1.9}
+.pv-unified-header .pv-home-menu-overlay{position:fixed;inset:0;z-index:75;background:rgba(4,21,34,.16);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .2s ease}
+.pv-unified-header .pv-home-menu-overlay.open{opacity:1;pointer-events:auto}
+.pv-unified-header .pv-home-menu-panel{position:absolute;top:98px;right:max(18px,calc((100vw - 1140px)/2));width:min(410px,calc(100% - 36px));padding:18px;border-radius:28px;background:rgba(255,255,255,.97);border:1px solid rgba(255,255,255,.92);box-shadow:0 26px 70px rgba(10,43,69,.17);transform:translateY(-8px) scale(.98);transition:transform .2s ease}
+.pv-unified-header .pv-home-menu-overlay.open .pv-home-menu-panel{transform:none}
+.pv-unified-header .pv-home-menu-head{display:flex;align-items:center;justify-content:space-between;padding:6px 7px 15px}
+.pv-unified-header .pv-home-menu-head>span{font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:none;color:#738a9d}
+.pv-unified-header .pv-home-menu-head button{width:38px;height:38px;border:0;border-radius:12px;background:#edf4f8;color:#14233a;display:grid;place-items:center;cursor:pointer}
+.pv-unified-header .pv-home-menu-head button svg{width:19px;height:19px}
+.pv-unified-header .pv-home-menu-actions{display:grid;grid-template-columns:.82fr 1.18fr;gap:8px;margin-bottom:8px}
+.pv-unified-header .pv-home-menu-login,.pv-unified-header .pv-home-menu-primary{min-height:50px;padding:0 14px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:850;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.pv-unified-header .pv-home-menu-login{background:#fff;border:1px solid #d7e2ea;color:#29445b}
+.pv-unified-header .pv-home-menu-primary{gap:8px;background:#073f85;color:#fff;border:1px solid #073f85}
+.pv-unified-header .pv-home-menu-login:hover,.pv-unified-header .pv-home-menu-primary:hover{transform:translateY(-1px)}
+.pv-unified-header .pv-home-menu-primary:hover{background:#0a4d9e}
+.pv-unified-header .pv-home-menu-primary svg{width:16px;height:16px}
+.pv-unified-header .pv-home-menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pv-unified-header .pv-home-menu-grid a{min-height:78px;padding:14px;border-radius:18px;background:#f6f9fb;border:1px solid #edf2f5;display:flex;flex-direction:column;justify-content:center;transition:background .18s ease,transform .18s ease}
+.pv-unified-header .pv-home-menu-grid a:hover{background:#ecf7fd;transform:translateY(-1px)}
+.pv-unified-header .pv-home-menu-grid strong{font-size:14px;color:#1d3049}
+.pv-unified-header .pv-home-menu-grid span{margin-top:4px;color:#7890a1;font-size:11px;line-height:1.4}
+@media(max-width:1120px){.pv-unified-header .pv-home-header{gap:12px}
+.pv-unified-header .pv-home-brandname strong{font-size:16px}
+.pv-unified-header .pv-home-brandname small{font-size:14px}
+.pv-unified-header .pv-home-header .pv-home-nav a{padding:10px 8px;font-size:12px}
+.pv-unified-header .pv-home-header-actions{gap:4px}
+.pv-unified-header .pv-home-header-login{padding:0 8px;font-size:12px}
+.pv-unified-header .pv-home-header-cta{padding:0 10px;font-size:12px}
+}
+@media(max-width:920px){.pv-unified-header .pv-home-header .pv-home-nav{display:none}
+.pv-unified-header .pv-home-header-actions{margin-left:auto}
+}
+@media(max-width:760px){.pv-unified-header .pv-home-header{top:12px;width:calc(100% - 24px);height:58px;padding:0 8px 0 13px;border-radius:20px;gap:10px}
+.pv-unified-header .pv-home-brand{gap:7px}
+.pv-unified-header .pv-home-brandmark{width:32px;height:32px}
+.pv-unified-header .pv-home-brand-icon{width:32px!important;height:32px!important}
+.pv-unified-header .pv-home-brandname strong{font-size:15px}
+.pv-unified-header .pv-home-brandname small{font-size:14px;color:#526b82;font-weight:650}
+.pv-unified-header .pv-home-header-actions{display:none}
+.pv-unified-header .pv-home-menu-button{width:42px;height:42px;margin-left:auto;border-radius:13px}
+.pv-unified-header .pv-home-menu-button svg{width:23px;height:23px}
+.pv-unified-header .pv-home-menu-panel{top:auto;bottom:18px;left:12px;right:12px;width:auto}
+.pv-unified-header .pv-home-menu-actions{grid-template-columns:1fr 1fr}
+.pv-unified-header .pv-home-menu-grid{grid-template-columns:1fr}
+}
+@media(max-width:520px){.pv-unified-header .pv-home-menu-actions{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.pv-unified-header .pv-home-header .pv-home-nav a,.pv-unified-header .pv-home-header .pv-home-nav a::after,.pv-unified-header .pv-home-header-login,.pv-unified-header .pv-home-header-cta,.pv-unified-header .pv-home-menu-button,.pv-unified-header .pv-home-menu-overlay,.pv-unified-header .pv-home-menu-panel,.pv-unified-header .pv-home-menu-grid a,.pv-unified-header .pv-home-menu-login,.pv-unified-header .pv-home-menu-primary{transition:none}
+}
+
+.pv-unified-header .pv-home-header{
+  position:fixed!important;
+  z-index:90;
+  top:13px!important;left:50%!important;
+  transform:translateX(-50%)!important;
+  width:min(1170px,calc(100% - 48px))!important;
+  height:70px!important;
+  padding:0 15px 0 21px!important;
+  border:1px solid transparent!important;
+  border-radius:23px!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+  transition:top .28s ease,height .28s ease,background .28s ease,box-shadow .28s ease,border-color .28s ease,backdrop-filter .28s ease!important;
+}
+.pv-unified-header .pv-home-header.is-compact{
+  top:8px!important;
+  height:62px!important;
+  background:rgba(5,40,105,.84)!important;
+  border:1px solid rgba(163,223,255,.30)!important;
+  box-shadow:0 15px 42px rgba(0,26,76,.24)!important;
+  backdrop-filter:blur(22px) saturate(145%)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(145%)!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brandname strong{color:#fff!important;font-weight:800;font-size:20px!important}
+.pv-unified-header .pv-home-header .pv-home-brandname small{color:#e0eeff!important;font-size:13px!important;font-weight:600}
+.pv-unified-header .pv-home-header .pv-home-nav{display:flex;align-items:center;gap:3px;margin-left:auto}
+.pv-unified-header .pv-home-header .pv-home-nav a{color:#eff8ff!important;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;padding:10px 11px;border-radius:11px}
+.pv-unified-header .pv-home-header .pv-home-nav a:hover{color:white!important;background:rgba(109,217,250,.15);transform:none}
+.pv-unified-header .pv-home-header .pv-home-header-login{color:#fff!important}
+.pv-unified-header .pv-home-header .pv-home-header-cta{background:#57edf7!important;color:#073977!important;box-shadow:0 6px 18px rgba(0,36,100,.15)}
+.pv-unified-header .pv-home-header .pv-home-header-cta:hover{background:#abfdff!important}
+.pv-unified-header .pv-home-header .pv-home-menu-button{width:44px;height:44px;border-radius:13px;background:rgba(8,64,140,.65);border:1px solid rgba(121,220,250,.32)}
+.pv-unified-header .pv-home-header .pv-home-menu-button svg{width:23px;height:23px}
+.pv-unified-header .pv-home-menu-overlay{z-index:85}
+.pv-unified-header .pv-home-menu-panel{top:calc(100% + 8px);bottom:auto;background:rgba(5,37,90,.98);border-color:rgba(133,210,248,.27);box-shadow:0 22px 58px rgba(0,17,58,.42)}
+.pv-unified-header .pv-home-menu-head>span{color:#d5edff}
+.pv-unified-header .pv-home-menu-grid a{background:rgba(255,255,255,.07);border-color:rgba(129,208,246,.14)}
+.pv-unified-header .pv-home-menu-grid strong{color:#f1f9ff}
+.pv-unified-header .pv-home-menu-grid span{color:#b0c8df}
+.pv-unified-header .pv-home-menu-grid a:hover{background:rgba(79,220,247,.18)}
+.pv-unified-header .pv-home-menu-login{background:rgba(255,255,255,.09);border-color:rgba(129,208,246,.3);color:white}
+.pv-unified-header .pv-home-menu-primary{background:#58eaf5;color:#073a7a}
+@media(max-width:1150px){.pv-unified-header .pv-home-header .pv-home-nav{gap:0}
+.pv-unified-header .pv-home-header .pv-home-nav a{font-size:12px;padding:8px}
+}
+@media(max-width:940px){.pv-unified-header .pv-home-header .pv-home-nav{display:none}
+}
+@media(max-width:760px){.pv-unified-header .pv-home-header{top:10px!important;width:calc(100% - 28px)!important;height:60px!important;padding:0 9px 0 13px!important;border-radius:19px!important}
+.pv-unified-header .pv-home-header.is-compact{top:7px!important;height:54px!important}
+.pv-unified-header .pv-home-header .pv-home-brandname strong{font-size:17px!important}
+.pv-unified-header .pv-home-header .pv-home-brandname small{font-size:12px!important}
+.pv-unified-header .pv-home-header-actions{display:none}
+.pv-unified-header .pv-home-menu-panel{position:absolute;top:72px!important;bottom:auto!important;left:12px!important;right:12px!important;width:auto!important}
+}
+@media(prefers-reduced-motion:reduce){.pv-unified-header .pv-home-header{transition:none!important}
+}
+.pv-unified-header .pv-home-header .pv-home-brandname strong{
+  display:inline-flex!important;align-items:baseline!important;
+  font-size:20px!important;letter-spacing:-.035em!important;
+  gap:0!important;font-family:"Nunito Sans",Arial,sans-serif!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brandname strong::before,.pv-unified-header .pv-home-header .pv-home-brandname strong::after{
+  content:none!important;display:none!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brandname strong b{
+  color:#fff!important;font-weight:800!important;font-size:inherit!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brandname strong span{
+  color:#fff!important;font-weight:400!important;font-size:inherit!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brand-icon{
+  content:url('/assets/pv-telas-soft3d.svg')!important;
+  width:38px!important;height:38px!important;object-fit:contain!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brandmark{
+  width:38px!important;height:38px!important;flex:0 0 38px!important;
+}
+.pv-unified-header .pv-home-menu-overlay{z-index:95!important}
+.pv-unified-header .pv-home-menu-panel{
+  top:96px!important;
+  bottom:auto!important;
+  left:auto!important;
+  right:max(18px,calc((100vw - 1170px)/2))!important;
+  width:min(410px,calc(100% - 36px))!important;
+  max-height:calc(100dvh - 116px)!important;
+  overflow-y:auto!important;overscroll-behavior:contain;
+  color:#eef8ff!important;
+}
+.pv-unified-header .pv-home-menu-head button{
+  background:rgba(255,255,255,.12)!important;color:#fff!important;
+}
+.pv-unified-header .pv-home-menu-panel .pv-home-menu-login{color:#fff!important}
+.pv-unified-header .pv-home-menu-panel .pv-home-menu-primary{color:#073b7a!important}
+.pv-unified-header .pv-home-menu-panel .pv-home-menu-primary:hover{background:#a5ffff!important}
+@media(max-width:760px){.pv-unified-header .pv-home-header .pv-home-brandname strong{font-size:17px!important}
+.pv-unified-header .pv-home-header .pv-home-brand-icon{width:32px!important;height:32px!important}
+.pv-unified-header .pv-home-header .pv-home-brandmark{width:32px!important;height:32px!important;flex-basis:32px!important}
+.pv-unified-header .pv-home-menu-panel{
+   top:79px!important;left:14px!important;right:14px!important;
+   width:auto!important;max-height:calc(100dvh - 96px)!important;
+ }
+}
+.pv-unified-header .pv-home-header .pv-home-brand{
+  display:inline-flex!important;align-items:center!important;gap:10px!important;
+  color:#fff!important;white-space:nowrap;flex-shrink:0;
+}
+.pv-unified-header .pv-home-header .pv-header-product{
+  font:800 28px/1 "Nunito Sans",Arial,sans-serif;
+  letter-spacing:-.055em;
+}
+.pv-unified-header .pv-home-header .pv-header-institutional{
+  display:inline-flex;align-items:center;gap:5px;
+  border-left:1px solid rgba(255,255,255,.38);padding-left:10px;
+}
+.pv-unified-header .pv-home-header .pv-header-symbol{
+  width:23px;height:23px;object-fit:contain;flex:none;
+}
+.pv-unified-header .pv-home-header .pv-header-symbol-dark{display:none}
+.pv-unified-header .pv-home-header .pv-header-wordmark{
+  font:400 15px/1 "Nunito Sans",Arial,sans-serif;letter-spacing:-.035em;
+}
+.pv-unified-header .pv-home-header .pv-header-wordmark b{font-weight:800}
+.pv-unified-header .pv-home-header.is-compact{
+  background:rgba(255,255,255,.96)!important;
+  border-color:#dce7f3!important;
+  box-shadow:0 10px 30px rgba(9,46,112,.15)!important;
+}
+.pv-unified-header .pv-home-header.is-compact .pv-home-brand{color:#092e70!important}
+.pv-unified-header .pv-home-header.is-compact .pv-header-institutional{border-color:#dce7f3}
+.pv-unified-header .pv-home-header.is-compact .pv-header-symbol-light{display:none}
+.pv-unified-header .pv-home-header.is-compact .pv-header-symbol-dark{display:block}
+.pv-unified-header .pv-home-header.is-compact .pv-home-nav a,.pv-unified-header .pv-home-header.is-compact .pv-home-header-login{color:#38526a!important}
+.pv-unified-header .pv-home-header.is-compact .pv-home-nav a:hover,.pv-unified-header .pv-home-header.is-compact .pv-home-header-login:hover{
+  color:#073f85!important;background:#edf6fb!important;
+}
+.pv-unified-header .pv-home-header.is-compact .pv-home-header-cta{
+  color:#fff!important;background:#0757be!important;
+}
+.pv-unified-header .pv-home-header.is-compact .pv-home-header-cta:hover{background:#052b72!important}
+.pv-unified-header .pv-home-header.is-compact .pv-home-menu-button{
+  background:#0757be!important;color:#fff!important;border-color:transparent!important;
+}
+@media(max-width:760px){.pv-unified-header .pv-home-header .pv-home-brand{gap:8px!important}
+.pv-unified-header .pv-home-header .pv-header-product{font-size:25px}
+.pv-unified-header .pv-home-header .pv-header-institutional{padding-left:8px;gap:4px}
+.pv-unified-header .pv-home-header .pv-header-symbol{width:20px;height:20px}
+.pv-unified-header .pv-home-header .pv-header-wordmark{font-size:13px}
+.pv-unified-header .pv-home-header .pv-home-menu-button{width:42px;height:42px}
+}
+@media(max-width:340px){.pv-unified-header .pv-home-header .pv-header-product{font-size:23px}
+.pv-unified-header .pv-home-header .pv-header-wordmark{font-size:12px}
+}
+.pv-unified-header .pv-home-header{
+  box-sizing:border-box;
+  gap:22px!important;
+  padding:0 8px!important;
+  transition:top .28s ease,width .28s ease,height .28s ease,padding .28s ease,background .28s ease,box-shadow .28s ease,border-color .28s ease,backdrop-filter .28s ease!important;
+}
+.pv-unified-header .pv-home-header.is-compact{
+  top:9px!important;width:min(1100px,calc(100% - 48px))!important;
+  height:59px!important;padding:0 15px 0 21px!important;
+}
+.pv-unified-header .pv-home-header .pv-home-brand{margin-right:0!important;min-width:0}
+.pv-unified-header .pv-home-header .pv-home-nav{margin-left:auto!important;gap:3px}
+.pv-unified-header .pv-home-header .pv-home-nav a{white-space:nowrap;font-family:"Nunito Sans",Arial,sans-serif;font-weight:750}
+.pv-unified-header .pv-home-header .pv-home-header-actions{flex-shrink:0}
+.pv-unified-header .pv-home-header .pv-home-menu-button{flex-shrink:0}
+.pv-unified-header .pv-home-menu-panel{top:77px!important;right:max(24px,calc((100vw - 1100px)/2))!important;border-radius:21px!important;padding:14px!important;max-height:min(72dvh,660px)!important}
+.pv-unified-header .pv-home-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pv-unified-header .pv-home-menu-grid a{min-height:52px;padding:10px 12px;border-radius:12px}
+@media(min-width:761px) and (max-width:1080px){.pv-unified-header .pv-home-header{gap:12px!important}
+.pv-unified-header .pv-home-header .pv-home-nav{display:flex!important;gap:0!important}
+.pv-unified-header .pv-home-header .pv-home-nav a{padding:9px!important;font-size:12px!important}
+.pv-unified-header .pv-home-header .pv-home-header-actions{display:none!important}
+.pv-unified-header .pv-home-header .pv-home-menu-button{margin-left:0}
+}
+@media(max-width:760px){.pv-unified-header .pv-home-header:not(.is-compact){
+   top:7px!important;width:calc(100% - 32px)!important;height:54px!important;
+   padding:0 2px!important;
+ }
+.pv-unified-header .pv-home-header.is-compact{
+   top:7px!important;width:calc(100% - 28px)!important;height:54px!important;
+   padding:0 9px 0 13px!important;border-radius:18px!important;
+ }
+.pv-unified-header .pv-home-header{gap:8px!important}
+.pv-unified-header .pv-home-header .pv-home-nav,.pv-unified-header .pv-home-header .pv-home-header-actions{display:none!important}
+.pv-unified-header .pv-home-header .pv-home-menu-button{width:42px;height:42px;border-radius:13px;margin-left:auto}
+.pv-unified-header .pv-home-header:not(.is-compact) .pv-home-menu-button{background:rgba(5,43,114,.16);border-color:rgba(255,255,255,.45)}
+.pv-unified-header .pv-home-header .pv-header-product{font-size:25px}
+.pv-unified-header .pv-home-header .pv-header-symbol{width:23px;height:23px}
+.pv-unified-header .pv-home-menu-panel{top:70px!important;left:14px!important;right:14px!important;width:auto!important;padding:11px!important;max-height:min(67dvh,540px)!important}
+.pv-unified-header .pv-home-menu-grid a{min-height:47px}
+.pv-unified-header .pv-home-menu-actions{grid-template-columns:1fr}
+}
+@media(max-width:390px){.pv-unified-header .pv-home-menu-grid{grid-template-columns:1fr}
+}
+@media(max-width:340px){.pv-unified-header .pv-home-header .pv-header-product{font-size:22px}
+.pv-unified-header .pv-home-header .pv-header-wordmark{font-size:12px}
+.pv-unified-header .pv-home-header .pv-header-symbol{width:19px;height:19px}
+}
+@media(prefers-reduced-motion:reduce){.pv-unified-header .pv-home-header,.pv-unified-header .pv-home-header *{transition:none!important;animation:none!important}
+}
+.pv-unified-header .pv-home.pv-downloads .pv-home-header.is-compact .pv-home-nav a[aria-current="page"]{color:#073f85!important;background:#edf6fb!important}
+
+/* Shared shell only; no page layout rules. */
+.pv-unified-header{font-family:"Nunito Sans",Arial,sans-serif}
+.pv-unified-header *{box-sizing:border-box}
+.pv-unified-header a{text-decoration:none}
+.pv-unified-header button{font-family:inherit}
+.pv-unified-header .pv-home-header{display:flex;align-items:center}
+.pv-unified-header .pv-home-brand{flex-shrink:0}
+.pv-unified-header .pv-home-nav{display:flex;align-items:center}
+.pv-unified-header .pv-home-menu-overlay:not(.open){visibility:hidden}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-home-brand{color:#092e70!important}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-header-symbol-light{display:none}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-header-symbol-dark{display:block}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-header-institutional{border-color:#dce7f3}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-home-nav a,.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-home-header-login{color:#38526a!important}
+.pv-unified-header.light .pv-home-header:not(.is-compact) .pv-home-header-cta{background:#0757be!important;color:#fff!important}
+
+.pv-shared-inner{padding-top:85px}.pv-shared-legal .legal-page{padding-top:90px}.pv-unified-header button.pv-home-header-login,.pv-unified-header button.pv-home-menu-login{cursor:pointer}.pv-unified-header button.pv-home-header-cta,.pv-unified-header button.pv-home-menu-primary{border:0;cursor:pointer}.pv-unified-header .pv-home-header-login{background:transparent;border:0}.pv-unified-header .pv-home-header-actions [data-logged-in],.pv-unified-header .pv-home-menu-actions [data-logged-in]{white-space:nowrap}
